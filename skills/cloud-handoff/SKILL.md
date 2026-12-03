@@ -13,7 +13,7 @@ Write the prompt as a contract:
 
 1. State the user's task. Add nothing they did not ask for. Subtract nothing they did ask for.
 2. Give done-criteria the agent can check and an explicit out-of-scope list.
-3. If `~/.cursor/rules/pstack-models.mdc` exists in your environment, copy it under `/workspace` and attach it with the CloudAgent `files` param on every launch. Instruct the agent to copy it to the correct location in its own filesystem for pstack to pick it up before it does anything else.
+3. If `~/.cursor/rules/pstack-models.mdc` exists in your environment, copy it under `/workspace` and attach it with the CloudAgent `files` param on every launch. Instruct the agent to copy it to `~/.cursor/rules/pstack-models.mdc` in its own filesystem before it does anything else.
 4. Include any of your own rules and memories that apply to the task and any earlier chat context the agent cannot read in its instructions. Never include secrets, tokens, or credentials.
 
 Do not tell the agent to read a path on this computer. Attach or otherwise include what it needs.
