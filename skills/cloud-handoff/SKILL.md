@@ -18,10 +18,6 @@ Write the prompt as a contract:
 
 Do not tell the agent to read a path on this computer. Inline what it needs.
 
-## Launch
-
-When the pstack config exists, pick the launch model from the role line that matches the task. Split the slug into a base model id and its effort param using the CloudAgent `models` list (for example, `grok-4.7-high` is model `grok-4.7` with `reasoning_effort` `high`). Never pass a pstack slug as the model id.
-
 ## Review
 
 The bot owns the result. The agent's report is not proof.
