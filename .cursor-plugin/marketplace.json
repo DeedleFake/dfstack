@@ -1,0 +1,16 @@
+{
+  "name": "dfstack",
+  "owner": {
+    "name": "DeedleFake"
+  },
+  "metadata": {
+    "description": "A Cursor plugin of personal skills and whatnot."
+  },
+  "plugins": [
+    {
+      "name": "dfstack",
+      "source": "plugins/dfstack",
+      "description": "A Cursor plugin of personal skills and whatnot."
+    }
+  ]
+}
