@@ -1,0 +1,9 @@
+{
+  "name": "dfstack",
+  "description": "A Cursor plugin of personal skills and whatnot.",
+  "author": {
+    "name": "DeedleFake"
+  },
+  "repository": "https://github.com/DeedleFake/dfstack",
+  "license": "MIT"
+}
