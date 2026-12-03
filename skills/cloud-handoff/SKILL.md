@@ -5,7 +5,7 @@ description: >-
   Project. Not for local helper subagents.
 ---
 
-Cloud agents and Projects run on a VM that cannot read this bot's files, chat, memories, or `~/.cursor/rules`. Local helpers can. Do not use this skill for them.
+Cloud agents and Projects run on a VM that cannot read this bot's chat, memories, or `~/.cursor/rules`. Local helpers can. Do not use this skill for them.
 
 ## Kickoff
 
@@ -17,6 +17,10 @@ Write the prompt as a contract:
 4. Quote the bot rules and memories that apply to the task, and any earlier chat context the agent cannot read. Do not paraphrase. Omit rules that do not apply. Never include secrets, tokens, or credentials.
 
 Do not tell the agent to read a path on this computer. Inline what it needs.
+
+## Launch
+
+When the pstack config exists, pick the launch model from the role line that matches the task. Split the slug into a base model id and its effort param using the CloudAgent `models` list (for example, `grok-4.7-high` is model `grok-4.7` with `reasoning_effort` `high`). Never pass a pstack slug as the model id.
 
 ## Review
 
