@@ -1,25 +1,17 @@
 ---
 name: pr-status-page
-description: Build or update a status Page (canvas) for a pull request or merge request that lists only what the owner needs to worry about, meaning known and suspected issues, their statuses, and decisions waiting on them. Use for "status page for PR/MR #N", "issues and decisions page", or keeping such a page current as review findings come in.
+description: Build or update a status Page (canvas) for a pull request or merge request that lists anything important to its status, such as known and suspected issues, their statuses, and decisions waiting on the owner. Use for "status page for PR/MR #N", "issues and decisions page", or keeping such a page current as review findings come in.
 ---
 
 # PR status page
 
-A one-screen Page per pull request that answers three questions: what decisions are mine, what is wrong or might be wrong, and what state each item is in.
+A Page for a pull request that answers three questions: what decisions are mine, what is wrong or might be wrong, and what state each item is in.
 
 ## What goes on it
 
-- Known and suspected issues, each with its status.
-- Decisions the owner needs to make.
+Anything important to the PR's status such as known and suspected issues with their statuses, and decisions the owner needs to make.
 
-## What stays off it
-
-- CI and pipeline notes, test logs, and build output.
-- Evidence sections, methodology, and how each finding was reached.
-- History, timelines, and logs of what agents did.
-- Anything the owner doesn't need to act on or keep in mind.
-
-If an issue's status depends on evidence, give the conclusion in the row's `detail` field in one sentence, for example "Not live: the only caller passes contact fields." Don't add a separate evidence section.
+If an issue's status depends on evidence, give the conclusion in the row's `detail` field in one sentence, for example "Not live: the only caller passes contact fields."
 
 ## Layout
 
@@ -69,4 +61,3 @@ Status labels:
 - When the owner makes a decision, remove it from "Decisions for you".
 - Add new findings as new rows with new IDs, in the right section.
 - Bump the "As of" time on every edit.
-- With several related PRs, make one Page per PR so the owner can focus on one at a time.
